@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">Activity2</string>
+
+    <!-- String untuk FormIsian -->
+    <string name="home">Home</string>
+    <string name="nim">NIM</string> <!-- ✅ Tambahkan ini -->
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="alamat">Alamat</string>
+    <string name="jenis_kelamin">Jenis Kelamin</string>
+    <string name="laki_laki">Laki-Laki</string>
+    <string name="perempuan">Perempuan</string>
+    <string name="submit">Submit</string>
+
+    <!-- String untuk TampilData -->
+    <string name="tampilan_data">Tampilan Data</string>
+    <string name="back">Back</string>
 </resources>
